@@ -1,0 +1,1 @@
+API_KEY = "Enter API key"
